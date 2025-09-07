@@ -1,0 +1,35 @@
+# Ignore node_modules
+node_modules
+
+# Ignore build output
+build
+dist
+
+# Ignore logs
+*.log
+
+# Ignore environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Ignore Dockerfile (if you don't want to copy it)
+Dockerfile
+
+# Ignore git files
+.git
+.gitignore
+
+# Ignore coverage reports
+coverage
+
+# Ignore miscellaneous
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.idea
+.vscode
+*.swp
+*.swo
